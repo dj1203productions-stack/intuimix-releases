@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "0.61.0",
+      "date": "2026-11-30",
+      "title": "Your library, your sets",
+      "items": [
+        "Intuimix now works only with your own music files. Streaming sign-ins (TIDAL, SoundCloud and Spotify), the in-app streaming players, Apple Music previews and the Apple Music top 100 are gone.",
+        "Saved streaming sign-ins, streaming songs and lists loaded from those services are removed from this computer the first time you open this version. Your music files, sets, cues and other lists are not touched.",
+        "The Streaming page is now Charts. Open a playlist file or paste any song list to see which songs you own, then build a set from it.",
+        "Want streaming songs in a set? Build it here, send it to your DJ app, and add them there with your own subscription.",
+        "From here on, Intuimix puts its effort into building sets and keeping your library clean and organized, with tools like Tag Fixer and Double Take.",
+        "The beta tester agreement changed to match, so you'll be asked to accept it once more."
+      ]
+    },
+    {
       "version": "0.60.1",
       "date": "2026-11-29",
       "title": "What's new, right in the app",
