@@ -1,9 +1,22 @@
 {
   "entries": [
     {
+      "version": "0.62.0",
+      "date": "2026-11-30",
+      "title": "Magnets, New Music Inbox and Level Match",
+      "items": [
+        "Magnets: lists that fill themselves from your music by your rules, like House, 120 to 126 BPM, energy 7 and up. New songs that fit stick on by themselves. Find them in Tools, on the Charts page and in the side menu.",
+        "New Music Inbox (desktop app): pick the folder your downloads go into. New songs are found, added and analyzed for you, with anything that needs a look: doubles, tag fixes and the Magnets they joined.",
+        "Level Match: every song is measured for loudness, with the gain that brings your whole set to one even level. Previews can be leveled too, and ReplayGain tags can go into MP3, WAV and AIFF files.",
+        "Double Take can now move files that won't play into its folder, out of the way. Nothing is deleted, and Undo puts them back.",
+        "Important updates (legal or safety fixes) now install by themselves when you open Intuimix, before you start working. Every other update still asks first."
+      ]
+    },
+    {
       "version": "0.61.0",
       "date": "2026-11-30",
       "title": "Your library, your sets",
+      "required": true,
       "items": [
         "Intuimix now works only with your own music files. Streaming sign-ins (TIDAL, SoundCloud and Spotify), the in-app streaming players, Apple Music previews and the Apple Music top 100 are gone.",
         "Saved streaming sign-ins, streaming songs and lists loaded from those services are removed from this computer the first time you open this version. Your music files, sets, cues and other lists are not touched.",
