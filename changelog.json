@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.62.4",
+      "date": "2026-12-01",
+      "title": "Smoother and faster to open",
+      "items": [
+        "Intuimix opens faster: it no longer rewrites your whole saved library every time it starts.",
+        "Smoother while analyzing: songs are opened two at a time again, which keeps the app from getting choppy.",
+        "New Music Inbox analysis now waits until 30 seconds after Intuimix opens and runs gently in the background, so the app stays smooth while you work."
+      ]
+    },
+    {
       "version": "0.62.3",
       "date": "2026-12-01",
       "title": "Updates install by themselves",
