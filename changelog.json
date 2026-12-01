@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.62.1",
+      "date": "2026-11-30",
+      "title": "Faster analysis, with time left",
+      "items": [
+        "Analysis runs faster, most of all on big libraries: your library is saved now and then by the clock instead of every few songs, and more songs are opened at once on computers with 8 GB of memory or more.",
+        "While songs are analyzed you now see how long is left, like 1,240 of 8,500 done, about 2 hr 15 min left."
+      ]
+    },
+    {
       "version": "0.62.0",
       "date": "2026-11-30",
       "title": "Magnets, New Music Inbox and Level Match",
