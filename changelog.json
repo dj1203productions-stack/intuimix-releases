@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.62.2",
+      "date": "2026-12-01",
+      "title": "Clearer Analyze area",
+      "items": [
+        "When every song is already analyzed, Intuimix now says so where the Analyze button would be, instead of leaving the spot empty.",
+        "If some songs can't be analyzed because their files can't be reached, it tells you how many and how to fix it: plug in the drive or open the music folder again."
+      ]
+    },
+    {
       "version": "0.62.1",
       "date": "2026-11-30",
       "title": "Faster analysis, with time left",
