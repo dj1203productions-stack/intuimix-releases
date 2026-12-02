@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "version": "0.62.5",
+      "date": "2026-12-01",
+      "title": "Opens right away",
+      "items": [
+        "Intuimix opens right away from the library it saved last time. Your music folders are checked afterwards in the background, so nothing waits on it and you can keep working.",
+        "If a drive isn't plugged in, its folder is skipped and its songs are kept as they were.",
+        "New: Check my folders now, on the Music page, for when you've just added music and want it in right away.",
+        "Checking folders is faster too: many files are looked up at once instead of one by one.",
+        "When nothing changed in your folders, Intuimix no longer saves your whole library again after checking them.",
+        "How long each part of opening takes is now kept in Settings, Problem report, so a slow start can be tracked down.",
+        "The opening logo plays smoothly again: your library is loaded right after it instead of during it."
+      ]
+    },
+    {
       "version": "0.62.4",
       "date": "2026-12-01",
       "title": "Smoother and faster to open",
