@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.62.8",
+      "date": "2026-12-01",
+      "title": "No more playlist clutter",
+      "items": [
+        "Playlist and info files that come with album downloads (.m3u, .txt and the like) are no longer picked up when Intuimix looks through your music folders. Each one used to become its own line in the side menu.",
+        "Playlists you already have are now one line in the side menu, Playlists, with every song from them together. Each one is still listed on the Music page.",
+        "Want a playlist in? Add it on purpose with Add files, or drag it in."
+      ]
+    },
+    {
       "version": "0.62.7",
       "date": "2026-12-01",
       "title": "Fast with big libraries",
