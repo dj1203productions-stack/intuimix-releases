@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "version": "0.62.7",
+      "date": "2026-12-01",
+      "title": "Fast with big libraries",
+      "items": [
+        "Your library is now saved in small pieces instead of one huge file. Very big libraries (300,000 songs and up) could stop saving at all before; now they save reliably.",
+        "Opening is much faster: a 540,000-song library opens in about a second after the logo in our tests.",
+        "Saving no longer freezes the screen. After analyzing, only the songs that changed are saved, in a fraction of a second.",
+        "The opening screen now shows a progress bar and what Intuimix is doing while your library loads.",
+        "Analyzing now shows a progress bar too, along with how many songs are done and the time left.",
+        "The once-a-minute check of every song is gone. Each song is checked once after an update, quietly in the background.",
+        "Pop-up windows are no longer cut off at the top, and their title and buttons stay in view while the middle scrolls."
+      ]
+    },
+    {
       "version": "0.62.6",
       "date": "2026-12-01",
       "title": "A tidier side menu",
