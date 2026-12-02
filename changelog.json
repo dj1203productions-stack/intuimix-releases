@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "0.62.9",
+      "date": "2026-12-01",
+      "title": "Your files connect instantly",
+      "items": [
+        "When Intuimix opens, your songs connect to their files right away from what it saved, without searching your drive. Preview and Analyze work within a second or two, even with half a million songs.",
+        "The full look through your music folders for new and changed songs now runs once a day by itself, quietly in the background, instead of every time you open Intuimix. Check my folders now on the Music page runs it whenever you want.",
+        "Your New Music Inbox folder is still checked every time Intuimix opens, so new music shows up right away.",
+        "If a drive isn't plugged in, its songs are left as they are and connect again the next time it is.",
+        "Fixed: songs with the same file name in different folders (like every album's \"01 Intro.mp3\") were folded into one song. Each file now gets its own entry. The first folder check after this update adds them, which can take a while once on a big drive.",
+        "While the folder check runs, the button next to Open a music folder says Stop checking folders, so you can stop it any time."
+      ]
+    },
+    {
       "version": "0.62.8",
       "date": "2026-12-01",
       "title": "No more playlist clutter",
