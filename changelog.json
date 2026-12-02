@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "version": "0.62.6",
+      "date": "2026-12-01",
+      "title": "A tidier side menu",
+      "items": [
+        "The side menu shows one line for each music folder you opened, with all its subfolders counted together, instead of a line for every subfolder.",
+        "DJ app libraries and playlists have their own section, Music folders have theirs.",
+        "\"Needs analyzing\" is now \"To analyze\", so it fits in the side menu.",
+        "While Intuimix is connecting your music files after opening, it says so, instead of saying your files can't be reached."
+      ]
+    },
+    {
       "version": "0.62.5",
       "date": "2026-12-01",
       "title": "Opens right away",
