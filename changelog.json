@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "version": "0.64.5",
+      "date": "2026-12-05",
+      "title": "Live energy graph, analyze right in your set",
+      "items": [
+        "The energy graph reaches 10 again. It used to pull your shape down to about 7 when most songs were not analyzed yet.",
+        "Drag the energy graph and your set follows it live. Turn that off with the Live checkbox under the graph.",
+        "New: Analyze the songs in your set right from the Your set page, with one big button. Energy, BPM and key become real, and the set refits.",
+        "The Intelicue window shows its Analyze button as soon as it opens, so you can analyze songs first and then add cue points.",
+        "Naming your playlist is easier to find, before and after you build."
+      ]
+    },
+    {
       "version": "0.64.4",
       "date": "2026-12-05",
       "title": "The app no longer gets stuck busy",
