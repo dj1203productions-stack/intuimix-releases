@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.4",
+      "date": "2026-12-05",
+      "title": "The app no longer gets stuck busy",
+      "items": [
+        "If reading a music folder hit a problem, the app used to stay locked, and Build, Connect my music folder and others quietly did nothing. It now always unlocks.",
+        "Build, Connect my music folder and Save now say why when they cannot run.",
+        "A set that comes out shorter than asked now says how many songs matched and how many were left out."
+      ]
+    },
+    {
       "version": "0.64.3",
       "date": "2026-12-05",
       "title": "Analyze no longer gets stuck, and Intelicue finds more songs to analyze",
