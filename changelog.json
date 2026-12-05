@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.6",
+      "date": "2026-12-05",
+      "title": "Analyze in chunks, and a window for analyzed songs",
+      "items": [
+        "Analyze now works in chunks, so a big library does not overload the app. Pick 100, 250, 500, 1,000 or 2,500 songs at a time (500 to start). When a chunk finishes, press the button again for the next one.",
+        "New: See analyzed songs opens every analyzed song in its own window, with search, so the Music page stays short."
+      ]
+    },
+    {
       "version": "0.64.5",
       "date": "2026-12-05",
       "title": "Live energy graph, analyze right in your set",
