@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.3",
+      "date": "2026-12-05",
+      "title": "Analyze no longer gets stuck, and Intelicue finds more songs to analyze",
+      "items": [
+        "Intelicue: Analyze now also offers songs that were tried before but came back without a beatgrid, mix points or waveform.",
+        "If an analysis hit a problem, the app used to stay stuck on analyzing, and Save BPM and key did nothing. It now recovers by itself and tells you what happened.",
+        "Save BPM and key into MP3 files now says why when it can't run."
+      ]
+    },
+    {
       "version": "0.64.2",
       "date": "2026-12-04",
       "title": "Intelicue can analyze the songs it skipped",
