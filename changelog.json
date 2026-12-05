@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.2",
+      "date": "2026-12-04",
+      "title": "Intelicue can analyze the songs it skipped",
+      "items": [
+        "Intelicue: when some songs have not been analyzed yet, an Analyze button now shows right in its window. It analyzes just those songs, then you add the cue points.",
+        "After analyzing one DJ app playlist, the message now says how many songs were analyzed."
+      ]
+    },
+    {
       "version": "0.64.1",
       "date": "2026-12-04",
       "title": "Faster folders, smoother energy graph, better DJ app sync",
