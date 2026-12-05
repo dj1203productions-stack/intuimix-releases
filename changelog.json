@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "version": "0.64.1",
+      "date": "2026-12-04",
+      "title": "Faster folders, smoother energy graph, better DJ app sync",
+      "items": [
+        "Energy graph: drag a bar and the songs in that part of the set change right away, without freezing.",
+        "Connect my music folder: the “not connected” banner now clears by itself, the button tells you when your folders are still connecting in the background, and a drive that is unplugged stays in your list so it connects again when you plug it back in.",
+        "Your music folders are remembered one by one. A folder checked in the last 20 hours is not walked again, so reopening Intuimix is quicker, and a check you stop part way keeps what it finished.",
+        "DJ apps window: each playlist has an Analyze button that analyzes just that playlist. The songs need to be in a folder you have connected.",
+        "VirtualDJ: Sync also looks in Library, Application Support on a Mac, opens the folder chooser there, and accepts the folder around it. A song with hidden characters in its file name is no longer added again each time you send."
+      ]
+    },
+    {
       "version": "0.63.0",
       "date": "2026-12-02",
       "title": "Windows updates install fully",
