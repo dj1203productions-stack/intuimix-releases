@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.11",
+      "date": "2026-12-06",
+      "title": "Analyze one folder at a time",
+      "items": [
+        "When a music folder is open on the Music page, the Analyze button now works on that folder only and says so, for example \"Analyze 6,549 songs in DJDRIVE1\". Before, it started with the whole library."
+      ]
+    },
+    {
       "version": "0.64.10",
       "date": "2026-12-06",
       "title": "Add music, right where you work",
