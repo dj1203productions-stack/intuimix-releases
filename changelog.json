@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.14",
+      "date": "2026-12-06",
+      "title": "Build from menu keeps your pick",
+      "items": [
+        "Fixed the Build from menu snapping back to My whole library when you chose a folder."
+      ]
+    },
+    {
       "version": "0.64.13",
       "date": "2026-12-06",
       "title": "Build a set from one folder",
