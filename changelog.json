@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.12",
+      "date": "2026-12-06",
+      "title": "Clearer warning before saving into your files",
+      "items": [
+        "Save BPM and key into MP3 files now works on the folder that is open, and the warning says which folder (or that it is your whole library) before anything is changed. Cancel is right beside it."
+      ]
+    },
+    {
       "version": "0.64.11",
       "date": "2026-12-06",
       "title": "Analyze one folder at a time",
