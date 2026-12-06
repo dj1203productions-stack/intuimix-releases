@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.9",
+      "date": "2026-12-06",
+      "title": "Intelicue says why it can't analyze",
+      "items": [
+        "When songs in Intelicue can't be analyzed because their music files can't be reached, the window now says so plainly and shows an Open my music folder button. The Analyze button appears for every song whose file can be reached."
+      ]
+    },
+    {
       "version": "0.64.8",
       "date": "2026-12-06",
       "title": "Pick your main DJ app",
