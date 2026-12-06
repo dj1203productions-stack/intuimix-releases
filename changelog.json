@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.7",
+      "date": "2026-12-05",
+      "title": "Import check for broken files, and a note on Intelicue",
+      "items": [
+        "After you add a folder, Intuimix now checks every new song. Empty files and files that are not really the kind they say are marked broken and kept out of your sets. The status line says how many, and how many could not be found in your connected folders. Nothing is repaired or moved.",
+        "The Intelicue window and its button now say that cue points need your actual music files. A playlist alone only lists songs, so Intelicue cannot add cues to it. Connect the folder the songs are in."
+      ]
+    },
+    {
       "version": "0.64.6",
       "date": "2026-12-05",
       "title": "Analyze in chunks, and a window for analyzed songs",
