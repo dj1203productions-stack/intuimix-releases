@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.10",
+      "date": "2026-12-06",
+      "title": "Add music, right where you work",
+      "items": [
+        "New Add music button in the set window and in Intelicue. Pick songs from any drive, they are linked to the real files on this computer, analyzed right away, and you can hear them.",
+        "Sets are now built only from analyzed songs, so no BPM, key or energy in a set is a guess. Songs that aren't analyzed yet wait in your library until you analyze them. If nothing is analyzed yet, everything is offered so you are never stuck."
+      ]
+    },
+    {
       "version": "0.64.9",
       "date": "2026-12-06",
       "title": "Intelicue says why it can't analyze",
