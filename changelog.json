@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.8",
+      "date": "2026-12-06",
+      "title": "Pick your main DJ app",
+      "items": [
+        "The first-set guide now asks which DJ app you use: rekordbox, Serato, Traktor, VirtualDJ, Engine DJ or djay Pro. Your main app is shown first in the sync window. Change it any time from Settings, Getting started."
+      ]
+    },
+    {
       "version": "0.64.7",
       "date": "2026-12-05",
       "title": "Import check for broken files, and a note on Intelicue",
