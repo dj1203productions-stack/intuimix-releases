@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.15",
+      "date": "2026-12-07",
+      "title": "Send to rekordbox works with your songs",
+      "items": [
+        "Send to rekordbox now sends only the songs in your sets, as a small file rekordbox can read. Before, it wrote your whole library.",
+        "Each song is sent with where it really is on this computer. Songs this computer can't find are left out and counted, and if none can be found it tells you instead of showing Sent.",
+        "After sending, the message and the Help page say how to turn on rekordbox xml and set its Imported Library once. Choose No if rekordbox asks to load information from the tag, so your cues stay."
+      ]
+    },
+    {
       "version": "0.64.14",
       "date": "2026-12-06",
       "title": "Build from menu keeps your pick",
