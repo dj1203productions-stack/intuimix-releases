@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.16",
+      "date": "2026-12-07",
+      "title": "Send to rekordbox finds your songs",
+      "items": [
+        "Send to rekordbox now looks for each song in your open music folders, even when its saved place is from another computer or drive letter.",
+        "Sets that were being skipped because their songs were not found now go over to rekordbox."
+      ]
+    },
+    {
       "version": "0.64.15",
       "date": "2026-12-07",
       "title": "Send to rekordbox works with your songs",
