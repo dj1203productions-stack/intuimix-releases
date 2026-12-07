@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.17",
+      "date": "2026-12-07",
+      "title": "Pick whose cue points rekordbox uses",
+      "items": [
+        "Under the Send buttons you can now choose whose cue points rekordbox uses. The first choice, which is on unless you change it, keeps the cues rekordbox already has and adds Intuimix's only to songs that are new to rekordbox.",
+        "rekordbox keeps the cues it already has for songs it knows. With Use Intuimix's, the steps now include rekordbox's own Import To Collection step, which puts Intuimix's cues and grid on those songs too."
+      ]
+    },
+    {
       "version": "0.64.16",
       "date": "2026-12-07",
       "title": "Send to rekordbox finds your songs",
