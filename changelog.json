@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.19",
+      "date": "2026-12-09",
+      "title": "One folder at a time",
+      "items": [
+        "Click a big music folder in the menu, then open Folders inside under Analyze to pick one folder, like EDM or Deep House. Analyze then works on that folder only.",
+        "Send this folder to rekordbox sends the folder as one playlist with the same name, with its cue points and beatgrids. Songs not on this computer right now are left out and counted.",
+        "The folder shows how many songs are damaged, empty or silent, and how many are missing. Add cue points to this folder opens Intelicue for just that folder."
+      ]
+    },
+    {
       "version": "0.64.18",
       "date": "2026-12-08",
       "title": "Send buttons stay put",
