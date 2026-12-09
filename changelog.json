@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.20",
+      "date": "2026-12-09",
+      "title": "Folders inside shows all your songs",
+      "items": [
+        "Folders inside now counts every song in each folder. Songs saved with a path inside the music folder were left out before, so a folder like EDM showed only a few songs."
+      ]
+    },
+    {
       "version": "0.64.19",
       "date": "2026-12-09",
       "title": "One folder at a time",
