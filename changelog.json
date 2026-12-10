@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.30",
+      "date": "2026-12-10",
+      "title": "Big rekordbox libraries read in full",
+      "items": [
+        "Check for changes on rekordbox stopped with “Invalid string length” when the collection export was very big (close to 1 GB for about 140,000 songs). Intuimix now reads a big export in parts, so its playlists can be brought in."
+      ]
+    },
+    {
       "version": "0.64.29",
       "date": "2026-12-10",
       "title": "Clean up a playlist from your DJ app",
