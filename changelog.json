@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "0.64.23",
+      "date": "2026-12-09",
+      "title": "Quieter library check",
+      "items": [
+        "The library check after an update no longer reports the new music folder place of each song as a problem."
+      ]
+    },
+    {
+      "version": "0.64.22",
+      "date": "2026-12-09",
+      "title": "Songs remember where they sit in your music folders",
+      "items": [
+        "When a file in a music folder is a song you already have from rekordbox or VirtualDJ, Intuimix now remembers where it sits in the folder too. Folders inside counts it under the right folder, and after a restart it links to its file straight away.",
+        "Only when it is really the same song: same artist and title, or the same file size. Songs that only share a file name are left as they were.",
+        "Checking a music folder again skips these songs instead of reading every one again."
+      ]
+    },
+    {
       "version": "0.64.21",
       "date": "2026-12-09",
       "title": "Every song in a folder, and faster starts",
