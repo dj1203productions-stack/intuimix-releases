@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.21",
+      "date": "2026-12-09",
+      "title": "Every song in a folder, and faster starts",
+      "items": [
+        "Folders inside now counts every song stored in a folder, also songs that came into Intuimix from your rekordbox or VirtualDJ library. 2000's Music showed 1 song before; it now shows all of them.",
+        "After a restart, songs from your DJ app libraries that sit in an opened music folder link to their files straight away, without reading the drive again.",
+        "Connect my music folder while Intuimix is checking your folders now shows a note on every page, with Stop and pick a folder."
+      ]
+    },
+    {
       "version": "0.64.20",
       "date": "2026-12-09",
       "title": "Folders inside shows all your songs",
