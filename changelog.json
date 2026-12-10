@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.32",
+      "date": "2026-12-10",
+      "title": "Syncing brings in everything it finds",
+      "items": [
+        "Check for changes and the sync now agree. Hot cues and beatgrids from your DJ app now come in for songs found through your music folder too, not only songs at their first place. Before, rekordbox counted 110,711 songs with new hot cues, but the sync brought in only 2,715."
+      ]
+    },
+    {
       "version": "0.64.31",
       "date": "2026-12-10",
       "title": "rekordbox gets only what you send",
