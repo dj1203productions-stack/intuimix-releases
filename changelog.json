@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.33",
+      "date": "2026-12-10",
+      "title": "Featuring fix for names with numbers",
+      "items": [
+        "Tag Fixer now changes “ft” after a number in a name, like “Candyman 187 ft Snoop Dogg”. A height like “6 ft” is still left alone.",
+        "Builds now try again when the connection drops while putting an installer online."
+      ]
+    },
+    {
       "version": "0.64.32",
       "date": "2026-12-10",
       "title": "Syncing brings in everything it finds",
