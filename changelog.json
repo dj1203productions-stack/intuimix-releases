@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "version": "0.64.26",
+      "date": "2026-12-10",
+      "title": "Clean up one folder at a time",
+      "items": [
+        "Tag Fixer and Double Take now work on just the folder open on the Music page (Folders inside, a DJ app or a playlist), like Analyze. With no folder open they work on your whole library, as before.",
+        "Double Take moves extra copies into a Duplicates folder at the top of your music folder. Damaged files still go to the Double Take folder. Nothing is deleted, and Undo puts them back.",
+        "Double Take never moves a file that the copy you keep also uses."
+      ]
+    },
+    {
+      "version": "0.64.25",
+      "date": "2026-12-10",
+      "title": "Energy goes into your files and rekordbox",
+      "items": [
+        "Save BPM, key and energy now also writes each analyzed song's energy into the MP3: “Energy 7” in front of the comment (your comment is kept) and an Energy Level tag, the same way Mixed In Key does. rekordbox, Serato, Traktor, VirtualDJ, Engine DJ and djay all show the comment.",
+        "Sending to rekordbox puts the same “Energy 7” in front of each song's comment.",
+        "Only measured energy is written, never a guess, and a song that already has an energy is left alone."
+      ]
+    },
+    {
       "version": "0.64.24",
       "date": "2026-12-10",
       "title": "Analyzing keeps going behind other windows",
