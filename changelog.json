@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.31",
+      "date": "2026-12-10",
+      "title": "rekordbox gets only what you send",
+      "items": [
+        "Send to rekordbox now puts only what you pressed Send for in the rekordbox xml list: the folder, or the set on screen. Your other saved sets no longer show up there each time, so nothing extra is left in rekordbox. Syncing from the DJ apps window still sends your saved sets, as before."
+      ]
+    },
+    {
       "version": "0.64.30",
       "date": "2026-12-10",
       "title": "Big rekordbox libraries read in full",
