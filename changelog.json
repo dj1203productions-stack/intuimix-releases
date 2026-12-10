@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "0.64.29",
+      "date": "2026-12-10",
+      "title": "Clean up a playlist from your DJ app",
+      "items": [
+        "Tag Fixer and Double Take now ask which songs to look at: all your songs, the folder open on the Music page, or the songs in your set. Bring a playlist in from rekordbox (or another DJ app) as a set, and clean up just that playlist.",
+        "Double Take on a set takes the extra copies out of the set only. Your library and files stay as they are, and the playlist goes back to your DJ app without them. Undo puts them back.",
+        "Playlists brought in from a DJ app now find songs that first came from a DJ app and live in your music folder, so fewer songs are left out."
+      ]
+    },
+    {
+      "version": "0.64.28",
+      "date": "2026-12-10",
+      "title": "No more iTunes numbers in comments",
+      "items": [
+        "Some songs showed a row of numbers like “00000000 00000210 …” as their comment in rekordbox. Those are iTunes volume settings, not a comment. Intuimix no longer reads them as the comment and never sends them to rekordbox or writes them into a file."
+      ]
+    },
+    {
       "version": "0.64.27",
       "date": "2026-12-10",
       "title": "Double Take shows and moves the right files",
