@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.27",
+      "date": "2026-12-10",
+      "title": "Double Take shows and moves the right files",
+      "items": [
+        "Double Take now shows where each copy really is in your music folder, and moves that file. Songs that first came from a DJ app used to show an old drive name, and their files could not be moved."
+      ]
+    },
+    {
       "version": "0.64.26",
       "date": "2026-12-10",
       "title": "Clean up one folder at a time",
