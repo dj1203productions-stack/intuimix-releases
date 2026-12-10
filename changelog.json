@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.24",
+      "date": "2026-12-10",
+      "title": "Analyzing keeps going behind other windows",
+      "items": [
+        "Analyzing songs now runs at full speed even when Intuimix is behind other apps or on another desktop. Before, it slowed to a crawl until you brought the window back."
+      ]
+    },
+    {
       "version": "0.64.23",
       "date": "2026-12-09",
       "title": "Quieter library check",
