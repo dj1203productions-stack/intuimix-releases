@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.36",
+      "date": "2026-12-10",
+      "title": "Big syncs fixed, and all your cues reach rekordbox",
+      "items": [
+        "Syncing a very big rekordbox library could make Intuimix start over without bringing anything in. rekordbox's beatgrids now come in as a few steady pieces instead of one piece per beat, they are not copied, and only the songs that changed are saved.",
+        "Use Intuimix's on every song now really sends all of Intuimix's cue points to rekordbox. Before, songs rekordbox already had cues on only got pads E to H, so Mix in, Drop and Breakdown were left out. Send those playlists again to get them."
+      ]
+    },
+    {
       "version": "0.64.35",
       "date": "2026-12-10",
       "title": "rekordbox's automatic cues stay in rekordbox",
