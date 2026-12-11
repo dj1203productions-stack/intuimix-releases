@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.35",
+      "date": "2026-12-10",
+      "title": "rekordbox's automatic cues stay in rekordbox",
+      "items": [
+        "Syncing with rekordbox no longer brings in rekordbox's automatic CUE(Auto) pads, only cues you or another app set. Your beatgrids still come in, and those pads are still left to rekordbox when you send, so Intelicue keeps all its pads free for your songs."
+      ]
+    },
+    {
       "version": "0.64.34",
       "date": "2026-12-10",
       "title": "Guides in the order you work",
