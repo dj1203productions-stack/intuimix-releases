@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.40",
+      "date": "2026-12-11",
+      "title": "Songs found the same way everywhere",
+      "items": [
+        "A song written with [ ] in its name, or with an accent, is now found the same way by every DJ app, even when an app writes those letters differently.",
+        "Converting another app's playlists no longer counts a song as missing when Intuimix knows it from your music folder."
+      ]
+    },
+    {
       "version": "0.64.39",
       "date": "2026-12-11",
       "title": "Send goes to your DJ apps",
