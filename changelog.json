@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "version": "0.64.46",
+      "date": "2026-12-11",
+      "title": "Serato crates on Mac drives (release fix)",
+      "items": [
+        "Same as 0.64.45: on a Mac, Serato crates for songs on an external drive now go to that drive. 0.64.45 did not finish building because of a check that only fits a Mac."
+      ]
+    },
+    {
+      "version": "0.64.45",
+      "date": "2026-12-11",
+      "title": "Serato crates now land on your external drives on a Mac",
+      "items": [
+        "On a Mac, Send to Serato DJ skipped the crate for songs on an external drive (like Music pak) and said the drive wasn't connected, even when its _Serato_ folder was. The crate now goes to that drive's _Serato_ folder, where Serato picks it up."
+      ]
+    },
+    {
       "version": "0.64.44",
       "date": "2026-12-11",
       "title": "Serato finds your songs where they really are",
