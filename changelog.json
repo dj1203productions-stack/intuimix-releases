@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.39",
+      "date": "2026-12-11",
+      "title": "Send goes to your DJ apps",
+      "items": [
+        "Intuimix now sends straight to rekordbox, Serato, VirtualDJ, Traktor, Engine DJ and djay Pro. The CDJ steps and the Copy to a USB stick button are gone; to play on CDJs, export from rekordbox as you normally do."
+      ]
+    },
+    {
       "version": "0.64.38",
       "date": "2026-12-10",
       "title": "Intelicue never doubles up",
