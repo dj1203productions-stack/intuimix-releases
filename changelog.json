@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.38",
+      "date": "2026-12-10",
+      "title": "Intelicue never doubles up",
+      "items": [
+        "Running Intelicue again on songs it already did no longer adds a second Mix in, Drop or other cue. It only adds the kinds a song doesn't have yet, and never right on top of a cue that is already there.",
+        "Syncing with a DJ app keeps the names of your cue points."
+      ]
+    },
+    {
       "version": "0.64.37",
       "date": "2026-12-10",
       "title": "Check for changes right after a big sync",
