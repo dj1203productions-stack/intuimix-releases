@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.37",
+      "date": "2026-12-10",
+      "title": "Check for changes right after a big sync",
+      "items": [
+        "Pressing Check for changes right after a big rekordbox sync could make Intuimix start over. It now lets go of the last read before reading your library again."
+      ]
+    },
+    {
       "version": "0.64.36",
       "date": "2026-12-10",
       "title": "Big syncs fixed, and all your cues reach rekordbox",
