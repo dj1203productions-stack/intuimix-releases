@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.44",
+      "date": "2026-12-11",
+      "title": "Serato finds your songs where they really are",
+      "items": [
+        "Send to Serato DJ now uses the place each song really is on this computer, the same way rekordbox does. Songs first added from another drive (an old drive name, D:, E:) used to keep that old place, so their crate was skipped and no cues went into the files.",
+        "If a song can't be opened, the note after a send now says so plainly instead of calling its tag unusual."
+      ]
+    },
+    {
       "version": "0.64.43",
       "date": "2026-12-11",
       "title": "Send gives cues only to the songs you sent",
