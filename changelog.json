@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "0.64.42",
+      "date": "2026-12-11",
+      "title": "Serato pads keep their names",
+      "items": [
+        "Cue points Intuimix saves for Serato now carry their names, so an Intelicue Drop shows as Drop on the pad in Serato.",
+        "Songs that Mixed In Key already gave Serato cues are no longer skipped, and Mixed In Key's old Energy 1 to 10 pads are cleared when Intuimix writes your cues."
+      ]
+    },
+    {
+      "version": "0.64.41",
+      "date": "2026-12-11",
+      "title": "Every song gets its own ID",
+      "items": [
+        "Each song in your library now has a permanent ID behind the scenes, given once the first time this version opens your library. Nothing changes on screen.",
+        "When Double Take finds a missing song in another folder, Intuimix remembers where it used to be, so a DJ app playlist that still uses the old place finds the song."
+      ]
+    },
+    {
       "version": "0.64.40",
       "date": "2026-12-11",
       "title": "Songs found the same way everywhere",
