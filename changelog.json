@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.43",
+      "date": "2026-12-11",
+      "title": "Send gives cues only to the songs you sent",
+      "items": [
+        "Sending a set to Serato, VirtualDJ, Traktor or Engine DJ now adds cue points and beatgrids only to the songs in that set. Sync now still updates your whole library."
+      ]
+    },
+    {
       "version": "0.64.42",
       "date": "2026-12-11",
       "title": "Serato pads keep their names",
