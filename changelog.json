@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.47",
+      "date": "2026-12-11",
+      "title": "Serato shows Intuimix's pads on songs Serato already had",
+      "items": [
+        "Serato keeps cues in two places inside an MP3. On songs Serato had saved before, it went by the older place and showed empty pads. Intuimix now writes pads 1 to 5 into both, like Serato does.",
+        "Only the music file's tag changes: nothing is written into Serato's own library.",
+        "Songs already sent get fixed the next time you send to Serato DJ. As always, the old tag is saved first, the music itself is checked unchanged, and Undo puts it back."
+      ]
+    },
+    {
       "version": "0.64.46",
       "date": "2026-12-11",
       "title": "Serato crates on Mac drives (release fix)",
