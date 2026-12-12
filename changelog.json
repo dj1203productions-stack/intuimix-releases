@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.53",
+      "date": "2026-12-12",
+      "title": "Serato Sync now is much faster the second time",
+      "items": [
+        "Sync now with Serato DJ remembers which songs it already checked. Songs whose cue points and file haven't changed are skipped, so a big library takes minutes instead of hours after the first sync."
+      ]
+    },
+    {
       "version": "0.64.52",
       "date": "2026-12-12",
       "title": "Serato crates made in Serato 4 now come through",
