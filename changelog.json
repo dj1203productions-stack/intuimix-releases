@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.50",
+      "date": "2026-12-12",
+      "title": "Intuimix sees your Serato crates of laptop-drive songs",
+      "items": [
+        "Check for changes on Serato DJ now finds crates of songs on your computer's own drive. Serato keeps those only in its own library, so Intuimix reads a copy of it and never changes Serato's file."
+      ]
+    },
+    {
       "version": "0.64.49",
       "date": "2026-12-12",
       "title": "Serato crates for songs on your laptop's own drive",
