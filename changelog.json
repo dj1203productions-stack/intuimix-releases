@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.51",
+      "date": "2026-12-12",
+      "title": "Serato card says what it found",
+      "items": [
+        "After Check for changes, the Serato DJ card says how many crates Intuimix found in Serato's own crate list, or why it couldn't read it, so a missing crate can be tracked down."
+      ]
+    },
+    {
       "version": "0.64.50",
       "date": "2026-12-12",
       "title": "Intuimix sees your Serato crates of laptop-drive songs",
