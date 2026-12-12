@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "version": "0.64.57",
+      "date": "2026-12-12",
+      "title": "Sets remember the exact file of each song",
+      "items": [
+        "A saved set now remembers which file each song is, so a song you have on two drives opens as the copy you saved, and its cue points go into that file.",
+        "After Send to Serato DJ, the steps say which playlist file to drag into Serato for songs on your computer's own drive."
+      ]
+    },
+    {
+      "version": "0.64.56",
+      "date": "2026-12-12",
+      "title": "Add music always answers",
+      "items": [
+        "Add music in the Intelicue window now says right there when it has to wait for something else to finish, instead of looking like it did nothing."
+      ]
+    },
+    {
       "version": "0.64.55",
       "date": "2026-12-12",
       "title": "Serato Sync now only touches songs Serato has",
