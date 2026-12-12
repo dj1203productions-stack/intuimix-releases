@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.49",
+      "date": "2026-12-12",
+      "title": "Serato crates for songs on your laptop's own drive",
+      "items": [
+        "Serato only makes crates for songs on your computer's own drive from a playlist file, so Send to Serato DJ now also saves one for those sets, in Documents, Intuimix, Serato playlists.",
+        "That folder opens after the send. Drag the file onto the empty space under your crates in Serato, once, and Serato makes the crate. Intuimix still writes nothing into Serato's database."
+      ]
+    },
+    {
       "version": "0.64.48",
       "date": "2026-12-12",
       "title": "Serato cues for M4A, FLAC, WAV and AIFF",
