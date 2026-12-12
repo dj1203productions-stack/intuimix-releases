@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "version": "0.64.55",
+      "date": "2026-12-12",
+      "title": "Serato Sync now only touches songs Serato has",
+      "items": [
+        "Sync now with Serato DJ used to get cues ready for every song in your library. Now it only puts cues into songs Serato already has, songs in the sets you send and the crates you bring in, so it is fast and leaves other files alone."
+      ]
+    },
+    {
+      "version": "0.64.54",
+      "date": "2026-12-12",
+      "title": "Serato help brought up to date",
+      "items": [
+        "The Serato card, the guide and the export zip now match what Intuimix does: cues go into MP3, M4A, FLAC, WAV and AIFF files, and the zip has a playlist for Serato DJ 4 to drag onto the empty space under your crates."
+      ]
+    },
+    {
       "version": "0.64.53",
       "date": "2026-12-12",
       "title": "Serato Sync now is much faster the second time",
