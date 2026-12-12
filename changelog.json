@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.52",
+      "date": "2026-12-12",
+      "title": "Serato crates made in Serato 4 now come through",
+      "items": [
+        "Serato 4 keeps crates you make or drop in, like a playlist, in its main library list. Check for changes now reads a copy of that list, so those crates show up as playlists you can bring in. Serato's files are never changed."
+      ]
+    },
+    {
       "version": "0.64.51",
       "date": "2026-12-12",
       "title": "Serato card says what it found",
