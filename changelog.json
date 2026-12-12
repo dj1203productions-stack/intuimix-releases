@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "version": "0.64.48",
+      "date": "2026-12-12",
+      "title": "Serato cues for M4A, FLAC, WAV and AIFF",
+      "items": [
+        "Send to Serato DJ now puts Intuimix's pads and grid into M4A, FLAC, WAV and AIFF songs too, not only MP3s.",
+        "Each file keeps its size where it can, the music itself is never touched, and Undo puts the old bytes back.",
+        "Songs where Serato showed pads with only times and no names (two cue lists run together) are repaired.",
+        "Check for changes now reads Serato's pads from every format, and from the place Serato uses for pads 1 to 5."
+      ]
+    },
+    {
       "version": "0.64.47",
       "date": "2026-12-11",
       "title": "Serato shows Intuimix's pads on songs Serato already had",
