@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.58",
+      "date": "2026-12-12",
+      "title": "Big Serato syncs no longer run out of memory",
+      "items": [
+        "Sync now with Serato DJ writes songs in small batches as they are ready instead of holding them all, so a big library can't run Intuimix out of memory. Undo last sync still puts every song back.",
+        "If a sync is ever cut off because Intuimix restarted, the Serato card says so and what to do next."
+      ]
+    },
+    {
       "version": "0.64.57",
       "date": "2026-12-12",
       "title": "Sets remember the exact file of each song",
