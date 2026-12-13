@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.71",
+      "date": "2026-12-13",
+      "title": "Serato sync shows where its time goes",
+      "items": [
+        "After Sync now with Serato, the card says how long getting cues ready took and where the time went (checking files, reading tags, waiting for memory), so a slow sync can be fixed at its real cause."
+      ]
+    },
+    {
       "version": "0.64.70",
       "date": "2026-12-13",
       "title": "Faster Serato sync, and sending to your DJ apps only",
