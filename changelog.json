@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.72",
+      "date": "2026-12-13",
+      "title": "Faster Serato sync for big libraries",
+      "items": [
+        "Faster: getting cues ready for Serato no longer holds songs back to wait for memory (it writes in small batches already), and reads each song with one trip to the drive instead of two."
+      ]
+    },
+    {
       "version": "0.64.71",
       "date": "2026-12-13",
       "title": "Serato sync shows where its time goes",
