@@ -1,6 +1,41 @@
 {
   "entries": [
     {
+      "version": "0.64.62",
+      "date": "2026-12-12",
+      "title": "Library backup, Send feedback and the memory guard, now in the app",
+      "items": [
+        "The installer now includes the two new desktop parts behind Library backup and Send feedback. 0.64.61 left them out, so it could not start and never shipped."
+      ]
+    },
+    {
+      "version": "0.64.61",
+      "date": "2026-12-12",
+      "title": "Memory guard for big libraries",
+      "items": [
+        "Checking Serato for changes now reads only the cue parts of each song's tag and skips the cover art, so a big library uses far less memory.",
+        "When the app's memory gets tight, big jobs (analyzing, Serato checks and syncs) slow down a little instead of running out of memory.",
+        "A big Serato sync remembers what it finished after every batch, so if it is cut off, the next Sync now skips those songs.",
+        "A saved set that came from a Serato crate now opens the exact files in that crate after every sync, even if it was once opened as other copies of the same songs."
+      ]
+    },
+    {
+      "version": "0.64.60",
+      "date": "2026-12-12",
+      "title": "Send feedback",
+      "items": [
+        "Settings has a new Send feedback: a 1 to 5 rating, what you were trying to do and what happened, what you'd love to see next, and screenshots you can paste or drop in. Your version and computer fill in by themselves, and your email app opens addressed to DJ1203 Labs."
+      ]
+    },
+    {
+      "version": "0.64.59",
+      "date": "2026-12-12",
+      "title": "Library backup",
+      "items": [
+        "Settings has a new Library backup: one copy of Intuimix's own library, saved sets and settings (never your music) in Documents, Intuimix, Library backup. It is made by itself about once a day, each one replaces the last, and Put it back restores it."
+      ]
+    },
+    {
       "version": "0.64.58",
       "date": "2026-12-12",
       "title": "Big Serato syncs no longer run out of memory",
