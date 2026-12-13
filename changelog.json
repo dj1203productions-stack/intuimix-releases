@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.64",
+      "date": "2026-12-12",
+      "title": "Two copies of a song stay two songs",
+      "items": [
+        "Fixed: two different files with the same file name in different album folders (for example King Zoo and Unknown Album) could be treated as one song, so cue points went to the other copy. Each file is now its own song.",
+        "Copies that were already folded together come apart the next time your music folder is checked."
+      ]
+    },
+    {
       "version": "0.64.63",
       "date": "2026-12-12",
       "title": "Big Serato syncs always finish",
