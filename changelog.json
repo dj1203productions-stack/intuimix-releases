@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.69",
+      "date": "2026-12-13",
+      "title": "Serato gets the exact file in your crate",
+      "items": [
+        "Fixed: a song whose file sits in your open music folder could be sent to Serato as another copy, one linked to it or one with the same file name in another artist's folder. The cues and the crate now use the song's own file."
+      ]
+    },
+    {
       "version": "0.64.68",
       "date": "2026-12-13",
       "title": "Each file belongs to the song it really is",
