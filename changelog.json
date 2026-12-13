@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.63",
+      "date": "2026-12-12",
+      "title": "Big Serato syncs always finish",
+      "items": [
+        "Fixed: with a very big library, Sync now with Serato could stop at the very end and wait for ever when the app's memory stayed full. The waiting workers now let go as soon as there is nothing left for them."
+      ]
+    },
+    {
       "version": "0.64.62",
       "date": "2026-12-12",
       "title": "Library backup, Send feedback and the memory guard, now in the app",
