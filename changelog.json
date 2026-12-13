@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.65",
+      "date": "2026-12-12",
+      "title": "Each file opens as its own song",
+      "items": [
+        "Fixed: a file could open as another copy of the same song that remembered it as an old location, so a Serato crate song got its cue points written to the other copy. A file now always opens as the song that is really there."
+      ]
+    },
+    {
       "version": "0.64.64",
       "date": "2026-12-12",
       "title": "Two copies of a song stay two songs",
