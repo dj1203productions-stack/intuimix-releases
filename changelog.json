@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.68",
+      "date": "2026-12-13",
+      "title": "Each file belongs to the song it really is",
+      "items": [
+        "Fixed: when one copy of a song was linked to another copy's file, Intuimix could treat that file as the wrong copy, so a crate song still went to Serato as the other copy. A file now always opens as the song whose own file it is."
+      ]
+    },
+    {
       "version": "0.64.67",
       "date": "2026-12-13",
       "title": "Sync sends each saved set with its own files",
