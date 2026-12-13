@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.66",
+      "date": "2026-12-12",
+      "title": "Sets from Serato crates always match the crate",
+      "items": [
+        "Fixed: a saved set made from a Serato crate that had once been opened as other copies of its songs kept those copies. At every sync it now takes the crate's exact songs and files again."
+      ]
+    },
+    {
       "version": "0.64.65",
       "date": "2026-12-12",
       "title": "Each file opens as its own song",
