@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.67",
+      "date": "2026-12-13",
+      "title": "Sync sends each saved set with its own files",
+      "items": [
+        "Fixed: Sync now sent a saved set by artist and title only, so a song you have twice (another album or drive) could go to your DJ app as the other copy, without the cues in the file you picked. Each song now goes out as the exact file the set was saved with."
+      ]
+    },
+    {
       "version": "0.64.66",
       "date": "2026-12-12",
       "title": "Sets from Serato crates always match the crate",
