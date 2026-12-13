@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "version": "0.64.70",
+      "date": "2026-12-13",
+      "title": "Faster Serato sync, and sending to your DJ apps only",
+      "items": [
+        "Faster: Sync now with Serato reads only the cue data of each MP3, not its cover art, and reads the whole tag only for songs that change. A large library took about 75 minutes before.",
+        "Removed: Copy to a USB stick. Intuimix sends sets to your DJ apps and Dropbox.",
+        "The first-set tips now name all six DJ apps: rekordbox, Serato, Traktor, VirtualDJ, Engine DJ and djay Pro.",
+        "Fixed: a library backup that is stopped part way now always cleans up its unfinished file."
+      ]
+    },
+    {
       "version": "0.64.69",
       "date": "2026-12-13",
       "title": "Serato gets the exact file in your crate",
