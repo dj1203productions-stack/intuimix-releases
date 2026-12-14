@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "version": "0.64.73",
+      "date": "2026-12-14",
+      "title": "VirtualDJ: sets show up in My Lists, with the right files",
+      "items": [
+        "Fixed: VirtualDJ 2024 and later keep lists in My Lists, so sets sent as old-style playlists did not show up. Sets now go to the Intuimix folder in My Lists (older VirtualDJ still gets it under Playlists).",
+        "Fixed: VirtualDJ got the place a song was saved from, which could be a drive that is not plugged in, so songs showed File Not Found. It now gets each song's real place on this computer, and its cues land on that song.",
+        "Fixed: Sync now added every song with cues to VirtualDJ's library. Now only songs in your sets are added.",
+        "Your VirtualDJ lists in My Lists now come in as playlists you can bring into Intuimix."
+      ]
+    },
+    {
       "version": "0.64.72",
       "date": "2026-12-13",
       "title": "Faster Serato sync for big libraries",
