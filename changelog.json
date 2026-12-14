@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.78",
+      "date": "2026-12-14",
+      "title": "A tidier Intuimix folder in VirtualDJ",
+      "items": [
+        "Fixed: lists that came in from VirtualDJ are no longer sent back to it as copies in the Intuimix folder of My Lists.",
+        "Fixed: a set sent again could show old songs or the same song twice in VirtualDJ, because VirtualDJ keeps the songs on a drive in a part of the list on that drive. Those parts are now cleared and resent with the rest, after a backup, so Undo last sync still puts them back."
+      ]
+    },
+    {
       "version": "0.64.77",
       "date": "2026-12-14",
       "title": "Sync now works with very big VirtualDJ libraries",
