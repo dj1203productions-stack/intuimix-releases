@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.77",
+      "date": "2026-12-14",
+      "title": "Sync now works with very big VirtualDJ libraries",
+      "items": [
+        "Fixed: Sync now with VirtualDJ could make Intuimix stop and restart while saving when VirtualDJ's library was very big (over 200,000 songs). The new library is now saved in small pieces, checked, and then swapped in, so it uses far less memory. Undo last sync works as before."
+      ]
+    },
+    {
       "version": "0.64.75",
       "date": "2026-12-14",
       "title": "Zip playlists find your songs, and a stopped sync tells you why",
