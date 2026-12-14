@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.74",
+      "date": "2026-12-14",
+      "title": "Undo last sync no longer throws away your DJ app's own changes",
+      "items": [
+        "Fixed: if VirtualDJ or Traktor saved changes of its own after a sync (songs played, cues set, new analysis), Undo last sync put the old library back without a word. Now nothing is put back until you choose Undo anyway.",
+        "Fixed: a VirtualDJ list with songs on an external drive came in missing those songs, because VirtualDJ keeps that part on the drive. Both parts now come in as one list, in VirtualDJ's order."
+      ]
+    },
+    {
       "version": "0.64.73",
       "date": "2026-12-14",
       "title": "VirtualDJ: sets show up in My Lists, with the right files",
