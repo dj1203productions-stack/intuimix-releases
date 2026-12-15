@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.82",
+      "date": "2026-12-15",
+      "title": "Faster Serato checks, and fewer songs left out",
+      "items": [
+        "Fixed: when a saved set used a second copy of a song (same artist and title, another file), sends to rekordbox, VirtualDJ and Serato could still leave it out. Every copy's place is checked now.",
+        "Faster: Check for changes with Serato no longer reads every song again. Songs with no Serato cues that did not change, and files that are not there, are skipped.",
+        "Fixed: if Intuimix restarts during a Check for changes, its card now says the check was cut off, why, and that nothing in the DJ app was changed."
+      ]
+    },
+    {
       "version": "0.64.81",
       "date": "2026-12-15",
       "title": "Fewer songs left out when you send to your DJ apps",
