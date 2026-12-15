@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.89",
+      "date": "2026-12-15",
+      "title": "Crash reports you choose to send",
+      "items": [
+        "Added: if Intuimix ever stops unexpectedly, the next time it opens it offers to send a short crash report to DJ1203 Labs. It opens in your email app so you see it first, and it has no songs, names or files.",
+        "Fixed: the playlist name box on the empty Build page really is empty now (0.64.88 still showed Warm Up 45 min).",
+        "Changed: the license agreement now says how Send feedback and crash reports work: sent only when you press Send, from your own email app, with no music files."
+      ]
+    },
+    {
       "version": "0.64.88",
       "date": "2026-12-15",
       "title": "VirtualDJ checks that do not crash, and a clean empty Build page",
