@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.84",
+      "date": "2026-12-15",
+      "title": "Much faster Sync now with Serato",
+      "items": [
+        "Faster: Sync now with Serato skips songs whose cues and grid Serato already has, so it only works on the songs Check for changes said are going out."
+      ]
+    },
+    {
       "version": "0.64.83",
       "date": "2026-12-15",
       "title": "Your saved sets stay safe after a restart",
