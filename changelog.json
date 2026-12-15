@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.85",
+      "date": "2026-12-15",
+      "title": "Clearer note when Serato crates are skipped",
+      "items": [
+        "Fixed: when a drive has no Serato folder yet, Sync now with Serato said the drive was not connected even when it was plugged in. It now says what is missing and how to fix it in Serato."
+      ]
+    },
+    {
       "version": "0.64.84",
       "date": "2026-12-15",
       "title": "Much faster Sync now with Serato",
