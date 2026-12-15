@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.81",
+      "date": "2026-12-15",
+      "title": "Fewer songs left out when you send to your DJ apps",
+      "items": [
+        "Fixed: songs that came in from a DJ app library could be left out when sending to rekordbox, VirtualDJ or Serato, even though the file was on this computer. Intuimix now checks each song's saved place and uses it when the file is there."
+      ]
+    },
+    {
       "version": "0.64.80",
       "date": "2026-12-15",
       "title": "Safer song matching in Clean up my VirtualDJ lists",
