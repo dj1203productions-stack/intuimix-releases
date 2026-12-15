@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.83",
+      "date": "2026-12-15",
+      "title": "Your saved sets stay safe after a restart",
+      "items": [
+        "Fixed: after Intuimix restarted, a new suggested set could get the same name as one of your saved sets, and the next Sync now saved it over your set. Now a saved set is only updated by the same set, edited."
+      ]
+    },
+    {
       "version": "0.64.82",
       "date": "2026-12-15",
       "title": "Faster Serato checks, and fewer songs left out",
