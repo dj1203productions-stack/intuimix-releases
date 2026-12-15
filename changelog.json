@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.90",
+      "date": "2026-12-15",
+      "title": "Beta updates, if you want them early",
+      "items": [
+        "Added: Settings, App and help, Get beta updates. Turn it on to get new versions a few days early. Off, you only get versions that have held up for a few days."
+      ]
+    },
+    {
       "version": "0.64.89",
       "date": "2026-12-15",
       "title": "Crash reports you choose to send",
