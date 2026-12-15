@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.64.80",
+      "date": "2026-12-15",
+      "title": "Safer song matching in Clean up my VirtualDJ lists",
+      "items": [
+        "Clean up my VirtualDJ lists now matches a missing song only to the same file: same name and same size (or the same folder when the size is not known), and only files that are really there right now."
+      ]
+    },
+    {
       "version": "0.64.79",
       "date": "2026-12-15",
       "title": "Clean up your VirtualDJ lists",
