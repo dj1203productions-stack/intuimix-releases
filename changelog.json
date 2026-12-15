@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.64.88",
+      "date": "2026-12-15",
+      "title": "VirtualDJ checks that do not crash, and a clean empty Build page",
+      "items": [
+        "Fixed: Check for changes with a big VirtualDJ library could make Intuimix restart. Its library is now read in pieces.",
+        "Fixed: when the Build page starts empty, the playlist name box is empty too, instead of showing an old automatic name."
+      ]
+    },
+    {
       "version": "0.64.87",
       "date": "2026-12-15",
       "title": "Help when VirtualDJ will not close",
