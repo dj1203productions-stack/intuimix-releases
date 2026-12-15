@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "version": "0.64.87",
+      "date": "2026-12-15",
+      "title": "Help when VirtualDJ will not close",
+      "items": [
+        "Added: if VirtualDJ still shows Open now after you quit it, its card tells you to quit it once more. VirtualDJ sometimes keeps running with no window while it saves."
+      ]
+    },
+    {
+      "version": "0.64.86",
+      "date": "2026-12-15",
+      "title": "A clean Build page when you open Intuimix",
+      "items": [
+        "Changed: Intuimix no longer builds a new set by itself every time it opens. The Build page starts empty, with a button to open your last saved set."
+      ]
+    },
+    {
       "version": "0.64.85",
       "date": "2026-12-15",
       "title": "Clearer note when Serato crates are skipped",
