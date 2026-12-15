@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.79",
+      "date": "2026-12-15",
+      "title": "Clean up your VirtualDJ lists",
+      "items": [
+        "New on the VirtualDJ card: Clean up my VirtualDJ lists. Check shows, list by list, songs listed twice and missing songs found on this computer or a drive. Nothing changes until you press Fix, every list is backed up first, and Undo puts them back.",
+        "Streaming songs and the Intuimix folder are left alone, and a song found nowhere stays in its list. No music file is ever deleted.",
+        "Fixed: with only a Magnet ticked, Pick songs myself showed only that Magnet's songs and hid the switch to show all your music."
+      ]
+    },
+    {
       "version": "0.64.78",
       "date": "2026-12-14",
       "title": "A tidier Intuimix folder in VirtualDJ",
