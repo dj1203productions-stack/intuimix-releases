@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.64.92",
+      "date": "2026-12-16",
+      "title": "rekordbox colour after a restart, and two smaller fixes",
+      "items": [
+        "Fixed: Send to rekordbox right after starting Intuimix put no orange colour on your analyzed songs. It now reads your rekordbox colours itself first, and still never changes a colour you set.",
+        "Open your last set on the Build page now says it's opening straight away, instead of looking stuck for a few seconds on a big library.",
+        "Sending one of VirtualDJ's own lists back to VirtualDJ now points you to that list, since no extra copy is made in the Intuimix folder."
+      ]
+    },
+    {
       "version": "0.64.91",
       "date": "2026-12-15",
       "title": "A colour for each DJ app, and songs marked as analyzed",
