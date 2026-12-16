@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "version": "0.64.94",
+      "date": "2026-12-16",
+      "title": "A crash fix, Clean up my lists for every DJ app, and a Stop button for AI builds",
+      "items": [
+        "Fixed a crash: Send to rekordbox and Send to djay Pro now look up only the songs being sent in your rekordbox export, a piece at a time, instead of loading the whole file.",
+        "Sync now with a big rekordbox library uses far less memory (about a third), which should stop the rare restart right after an update.",
+        "New on each DJ app card: Clean up my lists. It finds songs listed twice and missing songs. Your own lists are never changed: you get cleaned copies in an Intuimix Cleaned folder (rekordbox: playlist files to import).",
+        "VirtualDJ card: Check for leftovers finds song entries older versions of Intuimix added for files that are not on this computer, and removes them only after you say yes. Backed up, with Undo.",
+        "Long AI builds show how long they have taken and have a Stop and build without AI button. Saved sets now remember the description they were built from.",
+        "Tag Fixer, Double Take, Intelicue, Level Match and Magnets are now also in the Tools menu at the top of the screen.",
+        "Serato gets the orange analyzed colour on songs Intuimix cues, only when the song has no colour yet.",
+        "Fixed: the Key Wheel page was blank in Simple, and Live said no match for a song that is in your library but not analyzed yet."
+      ]
+    },
+    {
       "version": "0.64.93",
       "date": "2026-12-16",
       "title": "Send to djay Pro on a Mac, and fixes from testing on Windows",
