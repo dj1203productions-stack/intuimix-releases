@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "version": "0.64.91",
+      "date": "2026-12-15",
+      "title": "A colour for each DJ app, and songs marked as analyzed",
+      "items": [
+        "Each DJ app's Send button has its own colour and a two-letter tag, with the app's name always written: rekordbox blue, Serato purple, VirtualDJ red, djay Pro pink, Traktor amber, Engine DJ green.",
+        "Songs Intuimix analyzed and cued turn orange in rekordbox and VirtualDJ, only when you haven't given them a colour yourself.",
+        "Intelicue can mark the songs it cued as analyzed inside MP3, WAV and AIFF files. It's a switch in the Intelicue window, and Take the tags back out undoes it.",
+        "Behind the scenes: the code is split into parts, one per DJ app, so a fix for one app can't affect another.",
+        "Fixed: a note in Tag Fixer and four translations named another company's product."
+      ]
+    },
+    {
       "version": "0.64.90",
       "date": "2026-12-15",
       "title": "Beta updates, if you want them early",
