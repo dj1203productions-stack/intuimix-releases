@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "version": "0.64.93",
+      "date": "2026-12-16",
+      "title": "Send to djay Pro on a Mac, and fixes from testing on Windows",
+      "items": [
+        "On a Mac, Send to djay Pro now works: it updates the file djay Pro 6 reads under External Apps, RB Collection, with your hot cues and BPM, and the steps match djay Pro 6.",
+        "On Windows, the djay Pro steps now point to Local Music, where djay lists your set.",
+        "On Windows, sets sent to VirtualDJ now go to VirtualDJ's own home folder, so they show up in VirtualDJ.",
+        "The rekordbox steps always include the first-time setup once rekordbox is connected, not only right after a send.",
+        "Fixed: extra copies Double Take had moved aside came back into new sets."
+      ]
+    },
+    {
       "version": "0.64.92",
       "date": "2026-12-16",
       "title": "rekordbox colour after a restart, and two smaller fixes",
