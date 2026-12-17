@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "version": "0.64.97",
+      "date": "2026-12-17",
+      "title": "Everything from 0.64.96, plus renamed drives and FLAC and M4A tags",
+      "items": [
+        "Includes all of 0.64.96, whose build did not finish: sets filled by playing time with backup songs, one-piece beatgrids, smoother AI order, and the Windows DJ app fixes.",
+        "A saved set whose drive was renamed now opens the copy of each song that can be reached.",
+        "The analyzed by Intuimix tag now also goes into FLAC and M4A files.",
+        "After analyzing a very big library, the screen says it is saving instead of looking frozen, and the + next to Your music goes straight to Add more music.",
+        "Dragging a bar in the energy graph always lets go, even if the mouse is released outside the window."
+      ]
+    },
+    {
+      "version": "0.64.96",
+      "date": "2026-12-17",
+      "title": "Sets fill by playing time, backup songs, and steadier beatgrids",
+      "items": [
+        "Sets are now filled by playing time, so a 4-hour set has enough songs for 4 hours, and every set gets backup songs: as much playing time again in other songs that fit, sent next to it as a (backup) list.",
+        "Beatgrids no longer break into many small tempo pieces. A steady song gets one grid from start to end, and songs analyzed before are analyzed again when you press Analyze.",
+        "Sets the AI puts in order keep its flow but avoid big BPM jumps and key clashes.",
+        "Whole recorded DJ mixes (over 20 minutes) and extra copies moved aside by Double Take no longer go into sets unless you ask for them.",
+        "On Windows, VirtualDJ sets now arrive in VirtualDJ's own My Lists, and the steps for rekordbox and djay Pro point to the right places.",
+        "A song whose file was moved is no longer called damaged, and the Won't play list has Check them again.",
+        "Try again after a refused Send now repeats that Send."
+      ]
+    },
+    {
+      "version": "0.64.95",
+      "date": "2026-12-16",
+      "title": "Send to djay Pro works again, and teal for Serato",
+      "items": [
+        "Fixed Send to djay Pro and Send to rekordbox stopping with an error (RL is not defined) in 0.64.94.",
+        "Serato now gets a teal colour for analyzed songs instead of orange, because Serato shows missing files in orange.",
+        "On a Mac, the menu at the top of the screen now says Intuimix instead of dj-set-builder."
+      ]
+    },
+    {
       "version": "0.64.94",
       "date": "2026-12-16",
       "title": "A crash fix, Clean up my lists for every DJ app, and a Stop button for AI builds",
