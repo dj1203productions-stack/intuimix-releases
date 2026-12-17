@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "version": "0.64.98",
+      "date": "2026-12-17",
+      "title": "Full-length previews, and Level Match by playlist",
+      "items": [
+        "Song previews play the whole song again. On some computers a preview stopped after about 30 seconds and jumped to the next song.",
+        "Level Match lets you pick all your songs, the set you are building, or one playlist or folder, and shows a progress bar while it measures and writes tags.",
+        "The Music page opens faster with very big libraries, without the short freeze.",
+        "The djay Pro card explains that djay only shows Serato crate songs Serato already knows, and points to Send to djay Pro for the full set."
+      ]
+    },
+    {
       "version": "0.64.97",
       "date": "2026-12-17",
       "title": "Everything from 0.64.96, plus renamed drives and FLAC and M4A tags",
