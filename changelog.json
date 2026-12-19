@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "version": "0.64.99",
+      "date": "2026-12-19",
+      "title": "Traktor keys and colours, unplugged drives, smoother updates",
+      "items": [
+        "Traktor gets each song's key and a blue colour on songs Intuimix added cues to, without changing anything Traktor already has.",
+        "After Undo last sync, the Send button goes back to Send instead of still saying Sent.",
+        "After a send, Intuimix tells you how many songs are on a drive that is not plugged in, so your DJ app showing them as missing is no surprise.",
+        "A song moved to another folder keeps its cues, analysis and details instead of coming back as a new song.",
+        "Songs that won't play no longer count as analyzed, so set building uses the folder's other songs, and the analysis bar leaves them out.",
+        "The Done message after a send, with its Undo button, stays up long enough to read.",
+        "Open your last set skips backup lists, and a stopped AI build no longer changes the status line later.",
+        "On Windows, Update now closes every part of Intuimix before installing and keeps a log of each step, so updates finish."
+      ]
+    },
+    {
       "version": "0.64.98",
       "date": "2026-12-17",
       "title": "Full-length previews, and Level Match by playlist",
