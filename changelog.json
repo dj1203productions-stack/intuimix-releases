@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.65.0",
+      "date": "2026-12-19",
+      "title": "Traktor keys and colours on every song",
+      "items": [
+        "Traktor now gets each song's key and the blue colour on songs Intuimix cued, also on songs whose cue points were already in Traktor from an earlier send.",
+        "Songs in your sets that were saved on a Windows PC are no longer called an unplugged drive on a Mac (and the other way round); Intuimix says plainly where they came from."
+      ]
+    },
+    {
       "version": "0.64.99",
       "date": "2026-12-19",
       "title": "Traktor keys and colours, unplugged drives, smoother updates",
