@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.65.2",
+      "date": "2026-12-20",
+      "title": "Engine DJ 4 playlists",
+      "items": [
+        "Engine DJ 4: your sets now go into Engine DJ as playlists in an Intuimix folder. Before, the sync stopped with an error about the playlist order, and nothing was changed.",
+        "Engine DJ: a song that is in a set twice is listed once in its Engine DJ playlist."
+      ]
+    },
+    {
       "version": "0.65.1",
       "date": "2026-12-20",
       "title": "Paid keys, Engine DJ 4 cues, smoother search",
