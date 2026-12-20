@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "version": "0.65.1",
+      "date": "2026-12-20",
+      "title": "Paid keys, Engine DJ 4 cues, smoother search",
+      "items": [
+        "Paid plans are coming: Intuimix now accepts paid keys (Monthly, Yearly and Lifetime), which work on 3 computers and keep working after the beta ends. Beta keys work as before.",
+        "Engine DJ 4: Intuimix can now add its cue points to songs Engine DJ 4 has analyzed. Before, it left every song alone because Engine 4 stores its grids a little differently.",
+        "Engine DJ: big Engine libraries are read in pieces, so a sync no longer holds everything in memory at once, and the Engine DJ card explains more clearly how your sets reach Engine.",
+        "Searching your library and Live is smoother: the search waits until you stop typing, and hidden pages no longer redraw in the background."
+      ]
+    },
+    {
       "version": "0.65.0",
       "date": "2026-12-19",
       "title": "Traktor keys and colours on every song",
