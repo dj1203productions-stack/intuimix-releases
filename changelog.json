@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "version": "0.65.3",
+      "date": "2026-12-20",
+      "title": "Engine DJ playlists keep every song",
+      "items": [
+        "Engine DJ: a song whose main copy is in another folder or on another drive now goes into your Engine DJ playlist at the place Engine DJ knows it by. Before, a few such songs were left out."
+      ]
+    },
+    {
       "version": "0.65.2",
       "date": "2026-12-20",
       "title": "Engine DJ 4 playlists",
