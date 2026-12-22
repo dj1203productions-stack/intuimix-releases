@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "version": "0.65.5",
+      "date": "2026-12-22",
+      "title": "A cleaner look and small fixes",
+      "items": [
+        "Cleaner screens: one orange button for the main thing to do, Undo and Redo once at the top, the same icons everywhere, and quieter song rows in your set.",
+        "Build my set always fits in the side menu, and the Key Wheel's labels now fit inside the wheel.",
+        "Intuimix's fonts are built in, so it looks the same with no internet, like at a gig.",
+        "The energy graph's top colours are now coral and red, so orange always means a button. \"Match the line\" is now a button that says \"Line up\" and how many songs.",
+        "Fixes: the Mac startup disk name for Traktor is remembered, a Mac update asks you to drag Intuimix into Applications with OK instead of Try again, the crash note only says your email app opened when it did, and the support email is hello@dj1203labs.com everywhere."
+      ]
+    },
+    {
       "version": "0.65.4",
       "date": "2026-12-22",
       "title": "Security fixes",
