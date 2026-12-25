@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "version": "0.65.6",
+      "date": "2026-12-25",
+      "title": "Send your analyzed songs to djay Pro",
+      "items": [
+        "djay Pro on a Mac: Send all analyzed songs puts your analyzed songs in djay with their cue points and beatgrids, in playlists by folder. Sending a set adds it instead of replacing the last one. The steps are in Help, under Sync with your DJ apps.",
+        "Hot cue names with symbols in them no longer break the file sent to rekordbox or djay Pro.",
+        "Help: the tip on the Quick start page is easy to read again. It was squeezed into a thin column that ran down the window.",
+        "Settings: words keep a readable width, and the buttons go underneath when there isn't room beside them."
+      ]
+    },
+    {
       "version": "0.65.5",
       "date": "2026-12-22",
       "title": "A cleaner look and small fixes",
