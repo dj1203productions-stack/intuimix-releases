@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "0.67.1",
+      "date": "2026-12-28",
+      "title": "Intuimix Free's license, in plainer words",
+      "items": [
+        "Section 4 of the Intuimix Free license now says it plainly: Intuimix Free is free, and it stays free. It's in Settings, under License agreement.",
+        "If you have a key, nothing changes for you, and you won't be asked to accept anything again."
+      ]
+    },
+    {
       "version": "0.67.0",
       "date": "2026-12-28",
       "title": "Waveforms in your colors",
