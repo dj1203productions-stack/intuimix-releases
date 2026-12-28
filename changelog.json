@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "0.67.0",
+      "date": "2026-12-28",
+      "title": "Waveforms in your colors",
+      "items": [
+        "The RGB and 3-band waveform looks now come in four color sets: Sunset, Ember, Lagoon and Neon. Or pick My colors and choose your own for the bass, mids and highs. The colors are in Settings, and under your set in Expert.",
+        "If you already use RGB or 3-band, it starts on Sunset. The Signature look is the same as before.",
+        "Undo and Redo have new arrows."
+      ]
+    },
+    {
       "version": "0.66.0",
       "date": "2026-12-26",
       "title": "Intuimix Pro, and Intuimix Free on January 1",
