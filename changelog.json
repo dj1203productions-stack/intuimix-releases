@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "version": "0.68.0",
+      "date": "2026-12-30",
+      "title": "Intuimix is now Mixpedite DJ",
+      "required": true,
+      "items": [
+        "Same app, new name and logo. Your library, saved sets, settings and key are all still here.",
+        "The next time you send a set, it goes into a Mixpedite folder in your DJ app, and the old Intuimix folder is taken away. Your own playlists aren't touched. In rekordbox, you can delete the old Intuimix folder yourself.",
+        "Mixpedite DJ is the name of the app. What you're testing with your key is Mixpedite Pro, and the free version is Mixpedite Free. In your Applications folder or Start menu it says Mixpedite.",
+        "The license and the beta tester agreement are updated. If you have a key, Mixpedite asks you to read them and check a box before you go on. We keep which version you agreed to and when, next to your sign-up.",
+        "On Windows, updates install by themselves again from this version on.",
+        "The energy graph now keeps to the choices you built the set with. Drag a song's bar up or down and the new song fits the same BPM, keys, genres and vibe, also when you open a saved set or a night in parts. For sets saved before this version, it goes by the songs in the set."
+      ]
+    },
+    {
       "version": "0.67.1",
       "date": "2026-12-28",
       "title": "Intuimix Free's license, in plainer words",
